@@ -1,5 +1,5 @@
 # Bienvenido a la Wiki del juego Tres en Línea!
-En Tres en Línea retarás tu mente para ganar. Tres en Línea es el conocido juego callejero Triqui, ahora en la pantalla de tu compuatador.
+En Tres en Línea retarás tu mente para ganar. Tres en Línea es el conocido juego callejero Triqui, ahora en la pantalla de tu computador.
 
 # **¿QUÉ ES TRES EN LINEA?**
 Tres en Línea es un juego de estrategia donde dos jugadores se enfrentarán para lograr marcar 3 puntos lineales en un tablero. 
